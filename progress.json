@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-19T21:43:00.204Z",
+  "items": {
+    "problem:1395": {
+      "kind": "problem",
+      "id": "1395",
+      "title": "IoU and Mean Average Precision for Object Detection",
+      "difficulty": "hard",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/1395",
+      "path": "problems/1395-iou-and-mean-average-precision-for-object-detection",
+      "first_solved_at": "2026-12-19T21:42:55.842Z",
+      "last_pushed_at": "2026-12-19T21:42:55.842Z",
+      "language": "python",
+      "lines": 63
+    }
+  }
+}
