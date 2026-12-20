@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:43:00.204Z",
+  "generated_at": "2026-12-20T12:13:15.164Z",
   "items": {
     "problem:1395": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-19T21:42:55.842Z",
       "language": "python",
       "lines": 63
+    },
+    "problem:1408": {
+      "kind": "problem",
+      "id": "1408",
+      "title": "Ranking Metrics: NDCG@k, MRR and MAP@k",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1408",
+      "path": "problems/1408-ranking-metrics-ndcg-k-mrr-and-map-k",
+      "first_solved_at": "2026-12-20T12:13:14.390Z",
+      "last_pushed_at": "2026-12-20T12:13:14.390Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
